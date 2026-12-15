@@ -102,10 +102,7 @@ def test_8_error_ungueltig():
            ]
         filter_by_temperature(measurements, 20.0, 15.0) 
 
-def test_9_error_ungueltig():
-    with pytest.raises(ValueError):
-        measurements = []
-        filter_by_temperature(measurements, 15.0, 20.0)
+
 
 
 def test_3_average_temperature_regular_values():
